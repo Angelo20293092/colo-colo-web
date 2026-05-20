@@ -1,23 +1,42 @@
 # Colo-Colo Web
 
-Sitio web estático sobre Colo-Colo desarrollado con HTML5, CSS3 y Git.
+Sitio web estático sobre Colo-Colo desarrollado con HTML5, CSS3 y JavaScript.
 
 ## Descripción
-Este proyecto presenta información básica sobre Colo-Colo, incluyendo historia, palmarés, jugadores destacados y un formulario de contacto.
 
-## Estructura de carpetas
-- index.html
-- css/style.css
-- img/
-- README.md
+Proyecto académico enfocado en el desarrollo de una página web interactiva utilizando JavaScript puro, manipulación del DOM y uso de Git/GitHub.
 
-## Tecnologías usadas
+El sitio incluye:
+- Render dinámico de jugadores
+- Sistema de favoritos
+- Búsqueda dinámica
+- Diseño responsive con Flexbox
+
+---
+
+## Tecnologías utilizadas
+
 - HTML5
 - CSS3
+- JavaScript
 - Git
 - GitHub
+- Visual Studio Code
 
-## Prompts utilizados
-1. "Crear una página web sobre Colo-Colo con HTML semántico."
-2. "Diseñar un layout con Flexbox y colores oscuros."
-3. "Agregar un formulario de contacto básico."
+---
+
+## Estructura de carpetas
+
+```text
+colo-colo-web/
+│
+├── index.html
+├── README.md
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   └── main.js
+│
+├── img/
